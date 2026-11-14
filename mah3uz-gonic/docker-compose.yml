@@ -1,0 +1,24 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: mah3uz-gonic_web_1
+      APP_PORT: 80
+      # Subsonic clients sign in with gonic's own users; Umbrel's login page would block them.
+      PROXY_AUTH_ADD: "false"
+  web:
+    image: sentriz/gonic:v0.23.0@sha256:7b2298d905149ecb7e57cdd3bf7a40082758b9bda2e24454b41c17c99bf25e8f
+    restart: on-failure
+    stop_grace_period: 1m
+    user: "1000:1000"
+    environment:
+      - TZ=UTC
+      - GONIC_SCAN_AT_START_ENABLED=true
+      - GONIC_SCAN_WATCHER_ENABLED=true
+    volumes:
+      - ${APP_DATA_DIR}/data/data:/data
+      - ${APP_DATA_DIR}/data/cache:/cache
+      - ${APP_DATA_DIR}/data/podcasts:/podcasts
+      - ${APP_DATA_DIR}/data/playlists:/playlists
+      - ${UMBREL_ROOT}/data/storage/downloads/music:/music:ro

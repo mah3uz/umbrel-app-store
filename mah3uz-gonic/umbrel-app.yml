@@ -1,0 +1,36 @@
+manifestVersion: 1
+id: mah3uz-gonic
+name: Gonic
+category: Media
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/gonic.svg
+version: "0.23.0"
+port: 4747
+tagline: A lightweight music streaming server that speaks the Subsonic API
+description: >-
+  gonic is a free-software Subsonic-compatible music server. It streams your music to any Subsonic client
+  (DSub, Symfonium, Feishin, Sonixd, Supersonic and others) and has a small web interface for users, scans,
+  podcasts and Last.fm or ListenBrainz scrobbling.
+
+
+  Unlike many servers it can browse your library by folder as well as by tags, so it works well with music
+  organised in folders, even when the files are poorly tagged. It transcodes on the fly, follows changes to
+  your music folder as they happen, and supports podcasts, playlists and jukebox mode.
+
+
+  Your music is read from the Downloads/music folder in Umbrel's Files, read-only.
+  The default login is admin / admin: change the password after the first sign-in.
+releaseNotes: ""
+developer: sentriz
+website: https://github.com/sentriz/gonic
+dependencies: []
+repo: https://github.com/sentriz/gonic
+support: https://github.com/sentriz/gonic/issues
+gallery:
+  - https://raw.githubusercontent.com/sentriz/gonic/master/.github/scrot_1.png
+  - https://raw.githubusercontent.com/sentriz/gonic/master/.github/scrot_2.png
+  - https://raw.githubusercontent.com/sentriz/gonic/master/.github/scrot_3.png
+path: ""
+defaultUsername: admin
+defaultPassword: admin
+submitter: Mahfuz
+submission: https://github.com/mah3uz/umbrel-app-store/tree/master/mah3uz-gonic
