@@ -1,0 +1,33 @@
+manifestVersion: 1
+id: mah3uz-mailpit
+name: Mailpit
+category: developer
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/mailpit.svg
+version: "1.34.1"
+port: 8025
+tagline: An email and SMTP testing tool for developers
+description: >-
+  Mailpit catches the emails your apps send during development and shows them in a web inbox, so nothing
+  reaches real recipients by accident. You can view the HTML, text, headers, source and attachments of each
+  message, search the inbox, and check HTML compatibility and links.
+
+
+  To use it, set your app's SMTP host to your Umbrel's IP address and the port to 1025, with no username,
+  password or encryption. Emails are kept when the app restarts. By default, only the newest 500 are kept.
+
+
+  The inbox is protected by your Umbrel login. The SMTP port has no login, so any device that can reach your
+  Umbrel can send mail to Mailpit. Do not forward port 1025 on your router.
+releaseNotes: ""
+developer: Ralph Slooten
+website: https://mailpit.axllent.org
+dependencies: []
+repo: https://github.com/axllent/mailpit
+support: https://github.com/axllent/mailpit/issues
+gallery:
+  - https://raw.githubusercontent.com/axllent/mailpit/develop/server/ui-src/screenshot.png
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: Mahfuz
+submission: https://github.com/mah3uz/umbrel-app-store/tree/master/mah3uz-mailpit
